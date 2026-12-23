@@ -1,4 +1,4 @@
-FROM ghcr.io/linuxserver/baseimage-ubuntu:jammy@sha256:05b4bfe5e231f7a3e7ebeda3b47276f16673a86cc7bf1eea0cdb8225b30b5eae
+FROM ghcr.io/linuxserver/baseimage-ubuntu:jammy@sha256:066957a86fe326e16ee83cd91d1ecc881bf8f9a8c2c66757eddb371dc23e3d51
 
 LABEL maintainer="sdwilsh"
 LABEL org.opencontainers.image.description="This talks to Brultech devices over a serial port and sends their data to an MQTT server"
